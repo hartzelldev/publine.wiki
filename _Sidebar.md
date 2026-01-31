@@ -1,7 +1,13 @@
-## Table of Contents
+### [[Home]]
+* [[Getting Started]]
+* [[Managing Projects]]
 
-### Getting Started
+### Authoring Tools
+* [[Chapters And AI Tools]]
+* [[Social And Licensing]]
 
-- [Installation](Installation)
-- [Creating a New Project](New-Project)
- 
+### Output
+* [[Layout And Publishing]]
+
+---
+[Return to Repository](https://github.com/hartzelldev/publine)
